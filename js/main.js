@@ -197,7 +197,7 @@
   const CAT = { "bassin": "Bassin", "eau-libre": "Eau libre", "vie-du-club": "Vie du club" };
   $("#news").innerHTML = [...C.actus].sort((a, b) => b.date.localeCompare(a.date)).map((a) => `
     <article class="post reveal" data-cat="${a.categorie}">
-      <div class="post__img"><img src="${esc(a.image)}" alt="" loading="lazy"><span class="post__cat">${CAT[a.categorie] || ""}</span></div>
+      <div class="post__img"><img src="${esc(a.image)}" alt="" loading="lazy"${a.cadrage ? ` style="object-position:${esc(a.cadrage)}"` : ""}><span class="post__cat">${CAT[a.categorie] || ""}</span></div>
       <div class="post__body">
         <time class="post__date" datetime="${a.date}">${esc(fmtDate(a.date, { day: "numeric", month: "long", year: "numeric" }))}</time>
         <h3 class="post__title">${esc(a.titre)}</h3>

@@ -550,6 +550,27 @@ window.GALERIE = {
        "h": 1600
       }
      ]
+    },
+    {
+     "titre": "Championnats régionaux à Granville",
+     "date": "5 et 6 décembre",
+     "photos": [
+      {
+       "src": "2026/championnats-normandie-granville-1.webp",
+       "w": 1200,
+       "h": 1600
+      },
+      {
+       "src": "2026/championnats-normandie-granville-2.webp",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "src": "2026/championnats-normandie-granville-3.webp",
+       "w": 1600,
+       "h": 1200
+      }
+     ]
     }
    ]
   },

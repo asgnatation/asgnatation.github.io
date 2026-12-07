@@ -170,6 +170,22 @@ window.CLUB = {
   actus: [
     {
       categorie: "bassin",
+      date: "2026-12-06",
+      titre: "Championnats régionaux à Granville",
+      image: "2026/championnats-normandie-granville-1.webp",
+      cadrage: "center 12%",
+      resume: "Un podium de 3è dans sa catégorie au 200m dos, une place de 5è au 100m dos et plus de 1000 points à la table de cotation au 50m dos avec un 29’’75, ce sont des Championnats Régionaux réussis pour Médéric Cotineau.",
+      texte: [
+        "Un grand bravo à lui qui a su, malgré une compétition en solo, représenter notre petit club au sein des plus grands."
+      ],
+      temps_forts: [
+        { valeur: "3e", label: "Médéric, 200 m dos (catégorie)" },
+        { valeur: "29\"75", label: "Médéric, 50 m dos (plus de 1 000 points)" },
+        { valeur: "5e", label: "Médéric, 100 m dos" }
+      ]
+    },
+    {
+      categorie: "bassin",
       date: "2026-11-22",
       titre: "Championnats départementaux à Fécamp",
       image: "2026/championnats-76-fecamp-2.webp",
