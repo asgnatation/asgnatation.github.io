@@ -174,8 +174,9 @@ window.CLUB = {
       titre: "Championnats régionaux à Granville",
       image: "2026/championnats-normandie-granville-1.webp",
       cadrage: "center 12%",
-      resume: "Un podium de 3è dans sa catégorie au 200m dos, une place de 5è au 100m dos et plus de 1000 points à la table de cotation au 50m dos avec un 29’’75, ce sont des Championnats Régionaux réussis pour Médéric Cotineau.",
+      resume: "Seul représentant de l'ASG aux Championnats régionaux de Granville, Médéric Cotineau repart avec un podium, une 5e place et plus de 1 000 points au 50 m dos.",
       texte: [
+        "Un podium de 3è dans sa catégorie au 200m dos, une place de 5è au 100m dos et plus de 1000 points à la table de cotation au 50m dos avec un 29’’75, ce sont des Championnats Régionaux réussis pour Médéric Cotineau.",
         "Un grand bravo à lui qui a su, malgré une compétition en solo, représenter notre petit club au sein des plus grands."
       ],
       temps_forts: [
