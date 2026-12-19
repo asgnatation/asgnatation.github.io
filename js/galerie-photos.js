@@ -571,6 +571,22 @@ window.GALERIE = {
        "h": 1200
       }
      ]
+    },
+    {
+     "titre": "Meeting Maîtres au Havre",
+     "date": "13 décembre",
+     "photos": [
+      {
+       "src": "2026/meeting-maitres-le-havre-2.webp",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "src": "2026/meeting-maitres-le-havre-1.webp",
+       "w": 1200,
+       "h": 1600
+      }
+     ]
     }
    ]
   },

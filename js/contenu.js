@@ -170,6 +170,27 @@ window.CLUB = {
   actus: [
     {
       categorie: "bassin",
+      date: "2026-12-13",
+      titre: "Meeting Maîtres au Havre",
+      image: "2026/meeting-maitres-le-havre-2.webp",
+      resume: "Dernière compétition 2026 en Seine-Maritime pour nos Maîtres : records personnels, belles séries et 3 nageurs qualifiés pour les Championnats de France N2.",
+      texte: [
+        "Retour sur la compétition des Maîtres du 13 décembre 2026 du Havre.",
+        "Belle ambiance pour cette dernière compétition 2026 en Seine Maritime. 80 nageurs étaient présents.",
+        "Accompagnés de Jennifer Dekkers en tant qu'officielle, Sylvain Masset, Walter Lozada & Francois Sévillano ont représenté l'ASG Natation.",
+        "Francois était aligné sur 50P, 100NL & NL. Il s'est battu pour gagner ses séries. Record personnel pulvérisé de 2.5s sur 50 NL. Il confirme sa qualification aux championnats de France nationale 2 des Maîtres et bat son record personnel de 1.5s sur 100NL.",
+        "Walter survole sa série au 400m nl avec un très bon temps de 6mn20 et une parfaite gestion du rythme. Il confirme aussi sa qualification sur le 50m nl aux N2.",
+        "Sylvain, aligné sur 50B, 50P, 50NL, confirme sa qualif aux N2 sur 50B et 50P. Trop pressé d'en finir, il se fait disqualifier pour départ anticipé sur 50NL.",
+        "L'équipe ressort motivée pour s'entrainer et performer sur les championnats de France N2 qui auront lieu le 13 & 14 février à Saint Quentin."
+      ],
+      temps_forts: [
+        { valeur: "3", label: "nageurs qualifiés aux Championnats de France N2 des Maîtres" },
+        { valeur: "-2\"5", label: "François, record personnel au 50 m NL" },
+        { valeur: "6'20", label: "Walter, 400 m NL" }
+      ]
+    },
+    {
+      categorie: "bassin",
       date: "2026-12-06",
       titre: "Championnats régionaux à Granville",
       image: "2026/championnats-normandie-granville-1.webp",
