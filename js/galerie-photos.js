@@ -587,6 +587,82 @@ window.GALERIE = {
        "h": 1600
       }
      ]
+    },
+    {
+     "titre": "Fête de fin d’année",
+     "date": "Décembre",
+     "photos": [
+      {
+       "src": "2026/fete-fin-annee-1.webp",
+       "w": 1600,
+       "h": 901
+      },
+      {
+       "src": "2026/fete-fin-annee-2.webp",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "src": "2026/fete-fin-annee-3.webp",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "src": "2026/fete-fin-annee-4.webp",
+       "w": 1200,
+       "h": 1600
+      },
+      {
+       "src": "2026/fete-fin-annee-5.webp",
+       "w": 1200,
+       "h": 1600
+      },
+      {
+       "src": "2026/fete-fin-annee-6.webp",
+       "w": 1200,
+       "h": 1600
+      },
+      {
+       "src": "2026/fete-fin-annee-7.webp",
+       "w": 1200,
+       "h": 1600
+      },
+      {
+       "src": "2026/fete-fin-annee-8.webp",
+       "w": 1200,
+       "h": 1600
+      },
+      {
+       "src": "2026/fete-fin-annee-9.webp",
+       "w": 1200,
+       "h": 1600
+      },
+      {
+       "src": "2026/fete-fin-annee-10.webp",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "src": "2026/fete-fin-annee-11.webp",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "src": "2026/fete-fin-annee-12.webp",
+       "w": 1200,
+       "h": 1600
+      },
+      {
+       "src": "2026/fete-fin-annee-13.webp",
+       "w": 1200,
+       "h": 1600
+      },
+      {
+       "src": "2026/fete-fin-annee-14.webp",
+       "w": 1200,
+       "h": 1600
+      }
+     ]
     }
    ]
   },

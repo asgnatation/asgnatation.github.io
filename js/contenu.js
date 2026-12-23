@@ -169,6 +169,16 @@ window.CLUB = {
   /* Actus et résultats. categorie : "bassin", "eau-libre" ou "vie-du-club" */
   actus: [
     {
+      categorie: "vie-du-club",
+      date: "2026-12-19",
+      titre: "Une fin d’année festive",
+      image: "2026/fete-fin-annee-1.webp",
+      resume: "Jeux sportifs, pot des adultes et compétition interne pour les jeunes et ados loisirs : la saison 2026 s’est terminée en fête. Reprise lundi 4 janvier 2027 !",
+      texte: [
+        "Une fin d’année festive pour les groupes de l’ASG Natation. Des jeux sportifs toute la semaine, un pot organisé jeudi soir pour les adultes et enfin une compétition interne pour nos jeunes et ados loisirs samedi matin qui a permis aux parents de visualiser les progrès réalisés depuis septembre. Nous vous souhaitons à tous de passer de bonnes fêtes de fin d’année et vous donnons rdv l’année prochaine lundi 4 janvier 2027 !! 🥳🥳"
+      ]
+    },
+    {
       categorie: "bassin",
       date: "2026-12-13",
       titre: "Meeting Maîtres au Havre",
